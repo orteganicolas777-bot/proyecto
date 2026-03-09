@@ -1,0 +1,134 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0c0c0c;
+color:white;
+}
+  
+
+.menu2{
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("fotos/fondo3.jpeg");
+    background-repeat: repeat;
+    background-size: 250px;
+}
+
+.menu{
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("fotos/fondo2.jpeg");
+    background-repeat: repeat;
+    background-size: 250px;
+}
+ 
+.caja-texto{
+  background: black;
+  color: white;
+  padding: 12px 25px;
+  font-size: 22px;
+  border-radius: 6px;
+  width: fit-content;
+  margin: auto;
+}
+
+
+.header{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+border-bottom:1px solid #333;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+}
+
+
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+
+
+.section{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:120px 10%;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+
+
+.section.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+
+
+.reverse{
+flex-direction:row-reverse;
+}
+
+
+
+.image-block{
+position:relative;
+}
+
+
+
+.main-img{
+width:380px;
+border-radius:10px;
+}
+
+
+
+.small-img{
+width:180px;
+position:absolute;
+bottom:-30px;
+left:-30px;
+border-radius:10px;
+border:5px solid #0c0c0c;
+}
+
+
+
+.text-block{
+max-width:400px;
+}
+
+
+
+button{
+background:transparent;
+border:1px solid white;
+color:white;
+padding:10px 20px;
+cursor:pointer;
+}
+
+
+
+footer{
+text-align:center;
+padding:80px;
+border-top:1px solid #333;
+}
